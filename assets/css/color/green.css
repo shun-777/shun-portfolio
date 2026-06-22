@@ -1,0 +1,25 @@
+.custom-nav .navbar-nav li a:hover,
+.custom-nav .navbar-nav li a:active,
+.custom-nav .navbar-nav li.active a {
+    color: #1bff4a !important;
+}
+
+.custom-nav.stickyadd .navbar-nav li a:hover,
+.custom-nav.stickyadd .navbar-nav li a:active,
+.custom-nav.stickyadd .navbar-nav li.active a {
+    color: #1bff4a !important;
+}
+
+.filter_menu a.active,
+.filter_menu a:hover {
+    color: #000;
+    background-color: #1bff4a;
+}
+
+.back_top {
+    background-color: #1bff4a;
+}
+
+.back_top i {
+    color: #000;
+}
